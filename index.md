@@ -7,5 +7,9 @@ subtitle: Blog post subtitle rendered by theme
 tags: welcoming
 comments: true
 ---
+---
+food: Pizza
+---
 
+<h1>{{ page.food }}</h1>
 This is the first line of rendered content in the post.
