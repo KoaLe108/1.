@@ -3,9 +3,5 @@ theme: minima
 layout: post
 title: This is set as the document title.
 ---
----
-food: Pizza
----
 
-<h1>{{ page.food }}</h1>
 This is visible body content, which might use Markdown, HTML, and Liquid templating.
